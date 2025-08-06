@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/4fb94a90a068405bb8d89f9ad90027fb/artifacts
+end_time: 1754456408577
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4fb94a90a068405bb8d89f9ad90027fb
+run_name: sassy-wasp-182
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754456408373
+status: 3
+tags: []
+user_id: varun

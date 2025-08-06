@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/fa0f2bc62376442cad63fb384f8c71e6/artifacts
+end_time: 1754457040000
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: fa0f2bc62376442cad63fb384f8c71e6
+run_name: welcoming-panda-594
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754457037168
+status: 3
+tags: []
+user_id: varun

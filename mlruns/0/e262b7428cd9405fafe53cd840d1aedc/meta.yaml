@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/e262b7428cd9405fafe53cd840d1aedc/artifacts
+end_time: 1754456617617
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e262b7428cd9405fafe53cd840d1aedc
+run_name: handsome-goat-261
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754456617306
+status: 3
+tags: []
+user_id: varun

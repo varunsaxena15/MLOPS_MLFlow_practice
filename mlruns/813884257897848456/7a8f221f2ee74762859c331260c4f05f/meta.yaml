@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/813884257897848456/7a8f221f2ee74762859c331260c4f05f/artifacts
+end_time: 1754459886342
+entry_point_name: ''
+experiment_id: '813884257897848456'
+lifecycle_stage: active
+run_id: 7a8f221f2ee74762859c331260c4f05f
+run_name: amusing-cod-958
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754459885619
+status: 3
+tags: []
+user_id: varun

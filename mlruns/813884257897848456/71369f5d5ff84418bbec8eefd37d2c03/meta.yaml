@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/813884257897848456/71369f5d5ff84418bbec8eefd37d2c03/artifacts
+end_time: 1754467553474
+entry_point_name: ''
+experiment_id: '813884257897848456'
+lifecycle_stage: active
+run_id: 71369f5d5ff84418bbec8eefd37d2c03
+run_name: gaudy-snake-426
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754467538992
+status: 3
+tags: []
+user_id: varun

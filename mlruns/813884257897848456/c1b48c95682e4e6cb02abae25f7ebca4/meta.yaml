@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/813884257897848456/c1b48c95682e4e6cb02abae25f7ebca4/artifacts
+end_time: 1754461795168
+entry_point_name: ''
+experiment_id: '813884257897848456'
+lifecycle_stage: active
+run_id: c1b48c95682e4e6cb02abae25f7ebca4
+run_name: big-hare-162
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754461779439
+status: 3
+tags: []
+user_id: varun
