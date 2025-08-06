@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/5409f6ec629a4cd7ab9e5472a71f97d8/artifacts
+end_time: 1754468321348
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 5409f6ec629a4cd7ab9e5472a71f97d8
+run_name: clean-turtle-126
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468321245
+status: 3
+tags: []
+user_id: varun

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/14deefb31cc8478f95a35ce9d6492ea9/artifacts
+end_time: 1754468321724
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 14deefb31cc8478f95a35ce9d6492ea9
+run_name: amusing-grouse-211
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468321625
+status: 3
+tags: []
+user_id: varun

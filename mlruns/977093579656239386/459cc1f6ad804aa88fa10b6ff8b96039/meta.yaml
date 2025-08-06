@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/459cc1f6ad804aa88fa10b6ff8b96039/artifacts
+end_time: 1754468365438
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 459cc1f6ad804aa88fa10b6ff8b96039
+run_name: capricious-croc-486
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468365268
+status: 3
+tags: []
+user_id: varun

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/df863d58627f48989172dcd1c5a589b3/artifacts
+end_time: 1754468364838
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: df863d58627f48989172dcd1c5a589b3
+run_name: crawling-sloth-980
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468364737
+status: 3
+tags: []
+user_id: varun

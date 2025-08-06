@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/73e9ec07fdf444eb948eb91fbccdea6c/artifacts
+end_time: 1754468387285
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 73e9ec07fdf444eb948eb91fbccdea6c
+run_name: skittish-snake-127
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468387187
+status: 3
+tags: []
+user_id: varun

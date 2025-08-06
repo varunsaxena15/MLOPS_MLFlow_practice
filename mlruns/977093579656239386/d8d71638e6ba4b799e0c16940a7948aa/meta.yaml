@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/d8d71638e6ba4b799e0c16940a7948aa/artifacts
+end_time: 1754468387031
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: d8d71638e6ba4b799e0c16940a7948aa
+run_name: salty-gull-900
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468386940
+status: 3
+tags: []
+user_id: varun

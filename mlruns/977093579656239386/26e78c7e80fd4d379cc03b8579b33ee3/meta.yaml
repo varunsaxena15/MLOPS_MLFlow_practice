@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/26e78c7e80fd4d379cc03b8579b33ee3/artifacts
+end_time: 1754468320986
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 26e78c7e80fd4d379cc03b8579b33ee3
+run_name: stylish-dolphin-893
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468320808
+status: 3
+tags: []
+user_id: varun

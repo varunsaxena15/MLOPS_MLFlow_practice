@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/98a572bb00da4dbea916c02bfea7e2ff/artifacts
+end_time: 1754468365240
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 98a572bb00da4dbea916c02bfea7e2ff
+run_name: classy-stork-209
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468365139
+status: 3
+tags: []
+user_id: varun

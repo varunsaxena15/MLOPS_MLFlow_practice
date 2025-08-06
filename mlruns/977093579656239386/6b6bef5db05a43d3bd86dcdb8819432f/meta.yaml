@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/6b6bef5db05a43d3bd86dcdb8819432f/artifacts
+end_time: 1754468365917
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 6b6bef5db05a43d3bd86dcdb8819432f
+run_name: defiant-fowl-650
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468356553
+status: 3
+tags: []
+user_id: varun

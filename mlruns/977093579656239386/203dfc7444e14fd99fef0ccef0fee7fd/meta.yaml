@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/203dfc7444e14fd99fef0ccef0fee7fd/artifacts
+end_time: 1754468320324
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 203dfc7444e14fd99fef0ccef0fee7fd
+run_name: traveling-crab-769
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468320166
+status: 3
+tags: []
+user_id: varun

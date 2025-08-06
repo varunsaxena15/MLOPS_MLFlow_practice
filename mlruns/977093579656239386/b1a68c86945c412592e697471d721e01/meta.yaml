@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/b1a68c86945c412592e697471d721e01/artifacts
+end_time: 1754468321469
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: b1a68c86945c412592e697471d721e01
+run_name: vaunted-shrimp-388
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468321376
+status: 3
+tags: []
+user_id: varun

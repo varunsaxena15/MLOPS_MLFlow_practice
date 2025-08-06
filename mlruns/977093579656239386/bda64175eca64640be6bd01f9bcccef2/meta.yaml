@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/bda64175eca64640be6bd01f9bcccef2/artifacts
+end_time: 1754468320594
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: bda64175eca64640be6bd01f9bcccef2
+run_name: bald-skunk-369
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468320379
+status: 3
+tags: []
+user_id: varun

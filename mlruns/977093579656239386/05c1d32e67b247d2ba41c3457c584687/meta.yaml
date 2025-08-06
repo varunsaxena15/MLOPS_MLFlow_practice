@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/05c1d32e67b247d2ba41c3457c584687/artifacts
+end_time: 1754468364431
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 05c1d32e67b247d2ba41c3457c584687
+run_name: nervous-snail-438
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468364325
+status: 3
+tags: []
+user_id: varun

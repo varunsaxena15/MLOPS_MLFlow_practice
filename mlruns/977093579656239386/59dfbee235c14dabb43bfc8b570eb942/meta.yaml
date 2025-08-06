@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/59dfbee235c14dabb43bfc8b570eb942/artifacts
+end_time: 1754468364704
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 59dfbee235c14dabb43bfc8b570eb942
+run_name: illustrious-vole-675
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468364600
+status: 3
+tags: []
+user_id: varun

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/cc3d13b6f81c43efb078cebb22ae7512/artifacts
+end_time: 1754468387155
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: cc3d13b6f81c43efb078cebb22ae7512
+run_name: classy-fish-446
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468387061
+status: 3
+tags: []
+user_id: varun

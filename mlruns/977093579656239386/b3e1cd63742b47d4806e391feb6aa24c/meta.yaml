@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/b3e1cd63742b47d4806e391feb6aa24c/artifacts
+end_time: 1754468322009
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: b3e1cd63742b47d4806e391feb6aa24c
+run_name: respected-perch-226
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468321879
+status: 3
+tags: []
+user_id: varun

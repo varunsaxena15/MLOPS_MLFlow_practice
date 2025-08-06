@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/6d7b1f713ccc4ac39b6b8d7d6a0c0c95/artifacts
+end_time: 1754468364249
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 6d7b1f713ccc4ac39b6b8d7d6a0c0c95
+run_name: exultant-fish-805
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468364127
+status: 3
+tags: []
+user_id: varun

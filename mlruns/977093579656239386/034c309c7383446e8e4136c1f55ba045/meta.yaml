@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/034c309c7383446e8e4136c1f55ba045/artifacts
+end_time: 1754468321196
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 034c309c7383446e8e4136c1f55ba045
+run_name: clean-zebra-925
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468321042
+status: 3
+tags: []
+user_id: varun

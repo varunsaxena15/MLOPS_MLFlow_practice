@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/8b89637f67c74edbb199668e93e2392e/artifacts
+end_time: 1754468364085
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 8b89637f67c74edbb199668e93e2392e
+run_name: merciful-slug-766
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468363909
+status: 3
+tags: []
+user_id: varun

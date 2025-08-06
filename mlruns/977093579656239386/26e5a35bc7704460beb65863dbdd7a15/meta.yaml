@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/26e5a35bc7704460beb65863dbdd7a15/artifacts
+end_time: 1754468365726
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 26e5a35bc7704460beb65863dbdd7a15
+run_name: rumbling-cat-52
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468365622
+status: 3
+tags: []
+user_id: varun

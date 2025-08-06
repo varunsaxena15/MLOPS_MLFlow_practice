@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/3f58f159c17f4ea19055669d65736313/artifacts
+end_time: 1754468365591
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 3f58f159c17f4ea19055669d65736313
+run_name: defiant-horse-325
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468365485
+status: 3
+tags: []
+user_id: varun

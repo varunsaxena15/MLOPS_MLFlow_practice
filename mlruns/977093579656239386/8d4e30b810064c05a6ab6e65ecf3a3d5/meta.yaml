@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/8d4e30b810064c05a6ab6e65ecf3a3d5/artifacts
+end_time: 1754468320115
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 8d4e30b810064c05a6ab6e65ecf3a3d5
+run_name: unruly-shrew-483
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468319966
+status: 3
+tags: []
+user_id: varun

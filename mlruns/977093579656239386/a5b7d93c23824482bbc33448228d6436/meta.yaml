@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/a5b7d93c23824482bbc33448228d6436/artifacts
+end_time: 1754468331965
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: a5b7d93c23824482bbc33448228d6436
+run_name: clumsy-bird-434
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468312051
+status: 3
+tags: []
+user_id: varun

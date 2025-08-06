@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/7306bdf9cd1c4ce7bb5cbad3e77adc25/artifacts
+end_time: 1754468386910
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 7306bdf9cd1c4ce7bb5cbad3e77adc25
+run_name: bustling-seal-613
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468386819
+status: 3
+tags: []
+user_id: varun

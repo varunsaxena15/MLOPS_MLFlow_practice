@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/cc78b75dff914dcb9d95954d0c8f59ea/artifacts
+end_time: 1754468386432
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: cc78b75dff914dcb9d95954d0c8f59ea
+run_name: silent-kit-88
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468386338
+status: 3
+tags: []
+user_id: varun

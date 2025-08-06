@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/c069e1aa255949acb5fd26a28d74762a/artifacts
+end_time: 1754468394688
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: c069e1aa255949acb5fd26a28d74762a
+run_name: legendary-shrike-778
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468380250
+status: 3
+tags: []
+user_id: varun

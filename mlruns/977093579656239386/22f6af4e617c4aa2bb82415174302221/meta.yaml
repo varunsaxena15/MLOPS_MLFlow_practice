@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/22f6af4e617c4aa2bb82415174302221/artifacts
+end_time: 1754468321849
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 22f6af4e617c4aa2bb82415174302221
+run_name: luminous-fowl-318
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468321753
+status: 3
+tags: []
+user_id: varun

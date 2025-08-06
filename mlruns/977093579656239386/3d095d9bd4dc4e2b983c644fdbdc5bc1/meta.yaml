@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/977093579656239386/3d095d9bd4dc4e2b983c644fdbdc5bc1/artifacts
+end_time: 1754468387669
+entry_point_name: ''
+experiment_id: '977093579656239386'
+lifecycle_stage: active
+run_id: 3d095d9bd4dc4e2b983c644fdbdc5bc1
+run_name: painted-elk-632
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468387566
+status: 3
+tags: []
+user_id: varun
